@@ -4,43 +4,36 @@ tools:
   - name: Pampano
     id: pampano
     category: Structural biology
-    tagline: Protein structures as networks
-    description: Explore residue and atom contacts in protein structures, inspect interactions in 3D, and export networks for downstream analysis. Use the browser app or the Python tool for larger structures.
+    description: Generates residue- or atom-level contact networks from protein structures, with 3D visualization and network export. Available as a browser application and a Python tool for larger structures.
     format: Browser + Python
     keywords: PDB mmCIF Cytoscape contacts bonds capsids
     repository: https://github.com/QVEU/pampano
     docs: https://github.com/QVEU/pampano#readme
     app: https://qveu.github.io/pampano/
-    featured: true
 
   - name: Anchovy
     id: anchovy
     category: Single-cell genomics
-    tagline: Viral genotypes, cell by cell
-    description: Reconstruct per-cell viral consensus genomes from barcoded long reads. Generate mutation annotations, genotype networks, and HTML reports with the analysis pipeline behind SEARCHLIGHT.
+    description: Reconstructs per-cell viral consensus genomes from barcoded long-read sequencing data. The SEARCHLIGHT analysis pipeline produces mutation annotations, genotype networks, and HTML reports.
     format: Python + Snakemake
     keywords: haplotypes FASTQ nanopore 10x SEARCHLIGHT consensus
     repository: https://github.com/QVEU/anchovy
     docs: https://github.com/QVEU/anchovy#readme
-    featured: true
 
   - name: Oarfish
     id: oarfish
     category: Sequence analysis
-    tagline: Polyproteins made easy
-    description: Map mature proteins onto viral polyproteins using NCBI annotations or your own files. Explore protein maps and export protein sequences, nucleotide sequences, and annotation tables.
+    description: Extracts mature protein sequences and coordinates from viral polyprotein annotations. Accepts NCBI accessions or uploaded files and exports protein and nucleotide sequences, annotation tables, and protein maps.
     format: Browser + Python
     keywords: GFF3 FASTA peptides genome annotation
     repository: https://github.com/QVEU/oarfish
     docs: https://github.com/QVEU/oarfish#readme
     app: https://qveu.github.io/oarfish/
-    featured: true
 
   - name: Mahimahi
     id: mahimahi
     category: Single-cell genomics
-    tagline: Resolve the strands of replication
-    description: Count positive- and negative-strand UMIs for each cell and reference template in single-cell sequencing data. Built for SCISSORS experiments, with tabular outputs for downstream analysis.
+    description: Counts positive- and negative-strand UMIs for each cell and reference template in single-cell sequencing data. Developed for SCISSORS experiments, with tabular outputs for downstream analysis.
     format: Python + Snakemake
     keywords: stranded 10x FASTQ SCISSORS replication
     repository: https://github.com/QVEU/mahimahi
@@ -49,8 +42,7 @@ tools:
   - name: Stickleback
     id: stickleback
     category: Library analysis
-    tagline: Find where an insertion landed
-    description: Map a known inserted sequence to its position in a reference. Supports single-end and paired-end Illumina FASTQs, with older SAM-based long-read scripts also available.
+    description: Maps known inserted sequences to positions in a reference template. Supports single-end and paired-end Illumina FASTQs; older SAM-based long-read scripts are also available.
     note: Also included in InDel Toolkit.
     format: Python
     keywords: insertion library QC nanopore Illumina FASTQ
@@ -60,8 +52,7 @@ tools:
   - name: InDel Toolkit
     id: indel-toolkit
     category: Library analysis
-    tagline: Insertion and deletion analysis
-    description: Analyze engineered insertions and deletions with Smelt and Stickleback in one repository. An experimental shared DNA allele caller also handles substitutions and complex local alleles.
+    description: Provides Smelt and Stickleback for the analysis of engineered deletions and insertions. An experimental shared DNA allele caller also supports substitutions and complex local alleles.
     format: Python
     keywords: Smelt deletion insertion amplicon alleles FASTQ SAM
     repository: https://github.com/QVEU/InDel_Toolkit
@@ -70,8 +61,7 @@ tools:
   - name: Doggo
     id: doggo
     category: Gene-set analysis
-    tagline: From gene scores to pathways
-    description: Test gene-set enrichment using resampling statistics. Work with per-gene scores from differential expression, single-cell markers, or other analyses using human or mouse gene sets.
+    description: Tests gene-set enrichment using resampling statistics and per-gene scores from differential expression, single-cell markers, or other analyses. Supports human and mouse gene sets.
     format: Python
     keywords: enrichment pathways Reactome GO RNA-seq statistics
     repository: https://github.com/QVEU/doggo
@@ -80,8 +70,7 @@ tools:
   - name: Barracuda
     id: barracuda
     category: Sequence analysis
-    tagline: Synonymous sequence barcodes
-    description: Design synonymous barcodes within a coding sequence using a compact command-line script.
+    description: A command-line script for designing synonymous barcodes within coding sequences.
     format: Python
     keywords: barcode codons synonymous design
     repository: https://github.com/QVEU/barracuda
@@ -90,8 +79,7 @@ tools:
   - name: lampRey
     id: lamprey
     category: Lab tools
-    tagline: Flow cytometry to analysis tables
-    description: Batch-convert FCS files exported from FlowJo into CSV tables for downstream analysis with a flowCore wrapper.
+    description: A flowCore wrapper for batch conversion of FCS files exported from FlowJo to CSV tables for downstream analysis.
     format: R
     keywords: FCS CSV flow cytometry flowCore FlowJo
     repository: https://github.com/QVEU/lampRey
@@ -100,8 +88,7 @@ tools:
   - name: ALIQUOT
     id: aliquot
     category: Lab tools
-    tagline: Automated assay workflows
-    description: Opentrons OT-2 and Flex protocols for liquid handling and infection quantification, with R scripts for processing and plotting assay data.
+    description: Python protocols for liquid handling and infection quantification on Opentrons OT-2 and Flex instruments, with R scripts for data processing and plotting.
     format: Python + R
     keywords: automation robot Opentrons liquid handling
     repository: https://github.com/QVEU/ALIQUOT
@@ -110,8 +97,7 @@ tools:
   - name: UKULELE
     id: ukulele
     category: Lab tools
-    tagline: Give inconclusive results a home
-    description: A shared, searchable record of negative and inconclusive experiments. Combine structured result intake, review through GitHub, and semantic search to make previous work easier to find.
+    description: A database for negative and inconclusive experimental results, with structured data entry, review through GitHub, and semantic search.
     format: Python + Web app
     keywords: knowledge database negative results search
     repository: https://github.com/QVEU/UKULELE
