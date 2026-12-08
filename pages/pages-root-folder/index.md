@@ -39,7 +39,7 @@ widget3:
 
 callforaction:
   url: /software/
-  text: "Explore QVEU Software"
+  text: "QVEU Software"
 
 permalink: /index.html
 #
