@@ -27,6 +27,10 @@
   - title: "Oscar Ojeda, Jr."
     url: "/labmembers/oo/"
 
+- title: Software
+  url: "/software/"
+  side: left
+
 - title: Trainee Resources
   url: "/nih/"
   side: left

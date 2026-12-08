@@ -37,6 +37,10 @@ widget3:
 # To change colors see sass/_01_settings_colors.scss
 #
 
+callforaction:
+  url: /software/
+  text: "Explore QVEU Software"
+
 permalink: /index.html
 #
 # This is a nasty hack to make the navigation highlight
