@@ -1,0 +1,164 @@
+# Public repositories only. Keep descriptions aligned with each project's README.
+# Add tools here; the page, search, categories, and counts update automatically.
+tools:
+  - name: Pampano
+    id: pampano
+    category: Structural biology
+    tagline: Protein structures as networks
+    description: Explore residue and atom contacts in protein structures, inspect interactions in 3D, and export networks for downstream analysis. Use the browser app or the Python tool for larger structures.
+    format: Browser + Python
+    keywords: PDB mmCIF Cytoscape contacts bonds capsids
+    repository: https://github.com/QVEU/pampano
+    docs: https://github.com/QVEU/pampano#readme
+    app: https://qveu.github.io/pampano/
+    featured: true
+
+  - name: Anchovy
+    id: anchovy
+    category: Single-cell genomics
+    tagline: Viral genotypes, cell by cell
+    description: Reconstruct per-cell viral consensus genomes from barcoded long reads. Generate mutation annotations, genotype networks, and HTML reports with the analysis pipeline behind SEARCHLIGHT.
+    format: Python + Snakemake
+    keywords: haplotypes FASTQ nanopore 10x SEARCHLIGHT consensus
+    repository: https://github.com/QVEU/anchovy
+    docs: https://github.com/QVEU/anchovy#readme
+    featured: true
+
+  - name: Oarfish
+    id: oarfish
+    category: Sequence analysis
+    tagline: Polyproteins made easy
+    description: Map mature proteins onto viral polyproteins using NCBI annotations or your own files. Explore protein maps and export protein sequences, nucleotide sequences, and annotation tables.
+    format: Browser + Python
+    keywords: GFF3 FASTA peptides genome annotation
+    repository: https://github.com/QVEU/oarfish
+    docs: https://github.com/QVEU/oarfish#readme
+    app: https://qveu.github.io/oarfish/
+    featured: true
+
+  - name: Mahimahi
+    id: mahimahi
+    category: Single-cell genomics
+    tagline: Resolve the strands of replication
+    description: Count positive- and negative-strand UMIs for each cell and reference template in single-cell sequencing data. Built for SCISSORS experiments, with tabular outputs for downstream analysis.
+    format: Python + Snakemake
+    keywords: stranded 10x FASTQ SCISSORS replication
+    repository: https://github.com/QVEU/mahimahi
+    docs: https://github.com/QVEU/mahimahi#readme
+
+  - name: Stickleback
+    id: stickleback
+    category: Library analysis
+    tagline: Find where an insertion landed
+    description: Map a known inserted sequence to its position in a reference. Supports single-end and paired-end Illumina FASTQs, with older SAM-based long-read scripts also available.
+    note: Also included in InDel Toolkit.
+    format: Python
+    keywords: insertion library QC nanopore Illumina FASTQ
+    repository: https://github.com/QVEU/stickleback
+    docs: https://github.com/QVEU/stickleback#readme
+
+  - name: InDel Toolkit
+    id: indel-toolkit
+    category: Library analysis
+    tagline: Insertion and deletion analysis
+    description: Analyze engineered insertions and deletions with Smelt and Stickleback in one repository. An experimental shared DNA allele caller also handles substitutions and complex local alleles.
+    format: Python
+    keywords: Smelt deletion insertion amplicon alleles FASTQ SAM
+    repository: https://github.com/QVEU/InDel_Toolkit
+    docs: https://github.com/QVEU/InDel_Toolkit#readme
+
+  - name: Doggo
+    id: doggo
+    category: Gene-set analysis
+    tagline: From gene scores to pathways
+    description: Test gene-set enrichment using resampling statistics. Work with per-gene scores from differential expression, single-cell markers, or other analyses using human or mouse gene sets.
+    format: Python
+    keywords: enrichment pathways Reactome GO RNA-seq statistics
+    repository: https://github.com/QVEU/doggo
+    docs: https://github.com/QVEU/doggo#readme
+
+  - name: Barracuda
+    id: barracuda
+    category: Sequence analysis
+    tagline: Synonymous sequence barcodes
+    description: Design synonymous barcodes within a coding sequence using a compact command-line script.
+    format: Python
+    keywords: barcode codons synonymous design
+    repository: https://github.com/QVEU/barracuda
+    docs: https://github.com/QVEU/barracuda#readme
+
+  - name: lampRey
+    id: lamprey
+    category: Lab tools
+    tagline: Flow cytometry to analysis tables
+    description: Batch-convert FCS files exported from FlowJo into CSV tables for downstream analysis with a flowCore wrapper.
+    format: R
+    keywords: FCS CSV flow cytometry flowCore FlowJo
+    repository: https://github.com/QVEU/lampRey
+    docs: https://github.com/QVEU/lampRey#readme
+
+  - name: ALIQUOT
+    id: aliquot
+    category: Lab tools
+    tagline: Automated assay workflows
+    description: Opentrons OT-2 and Flex protocols for liquid handling and infection quantification, with R scripts for processing and plotting assay data.
+    format: Python + R
+    keywords: automation robot Opentrons liquid handling
+    repository: https://github.com/QVEU/ALIQUOT
+    docs: https://github.com/QVEU/ALIQUOT#readme
+
+  - name: UKULELE
+    id: ukulele
+    category: Lab tools
+    tagline: Give inconclusive results a home
+    description: A shared, searchable record of negative and inconclusive experiments. Combine structured result intake, review through GitHub, and semantic search to make previous work easier to find.
+    format: Python + Web app
+    keywords: knowledge database negative results search
+    repository: https://github.com/QVEU/UKULELE
+    docs: https://github.com/QVEU/UKULELE#readme
+
+community:
+  - name: DIMPLE
+    description: Design oligo libraries and primers for programmed mutagenesis.
+    repository: https://github.com/QVEU/DIMPLE
+  - name: SPINE
+    description: Design oligo libraries and primers for programmed domain insertion.
+    repository: https://github.com/QVEU/SPINE_Q
+  - name: 10X snakepipe
+    description: Snakemake workflows for 10x Genomics Cell Ranger.
+    repository: https://github.com/QVEU/10X_snakepipe
+  - name: AlphaFold
+    description: Protein structure prediction software from Google DeepMind.
+    repository: https://github.com/QVEU/alphafold
+  - name: Freezer management
+    description: A Shiny app for inventory entry and visualization.
+    repository: https://github.com/QVEU/freezer_management
+
+research:
+  - name: Flavivirus sequence collections
+    description: Notebooks, sequences, and scripts for the ZiRCON library.
+    repository: https://github.com/QVEU/Flavi_Sequence_Collections
+  - name: Enterovirus DMS comparison
+    description: Code and data for comparative deep mutational scanning analyses.
+    repository: https://github.com/QVEU/EV_DMS_Comparison
+  - name: Enterovirus recombination
+    description: Files and scripts for studies of enterovirus diversification.
+    repository: https://github.com/QVEU/enterovirus_recombination
+  - name: Genotype-by-inhibitor interactions
+    description: Code and data for studies of enterovirus replication.
+    repository: https://github.com/QVEU/Genotype_Inhibitor_Interactions_Enterovirus_Replication
+  - name: WNV envelope DMS
+    description: Scripts and data for the WNV E manuscript.
+    repository: https://github.com/QVEU/WNV_E_DMS
+  - name: EV-A71 mutagenesis
+    description: Code and data from Bakhache et al. (2024).
+    repository: https://github.com/QVEU/EV-A71_Mutagenesis
+  - name: EVA71 DIMPLE analysis
+    description: Code from Bakhache et al. (2024).
+    repository: https://github.com/QVEU/eva71_dimple
+  - name: EVA71 reporters
+    description: Resources for reporter constructs and antiviral discovery.
+    repository: https://github.com/QVEU/EVA71_Reporters
+  - name: EVD68 GxE
+    description: Project code and analysis notebooks.
+    repository: https://github.com/QVEU/EVD68_GxE
